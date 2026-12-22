@@ -1,3 +1,22 @@
+# Exercício de React Testing Library
+
+![React](https://img.shields.io/badge/React-7C3AED?style=for-the-badge&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-7C3AED?style=for-the-badge&logo=typescript&logoColor=white) ![Testing Library](https://img.shields.io/badge/Testing%20Library-7C3AED?style=for-the-badge&logo=testinglibrary&logoColor=white)
+
+Prática de testes de componentes React. A aplicação contém um componente de publicação com imagem e texto, e configuração para React Testing Library.
+
+## Executar localmente
+
+```bash
+npm install
+npm start
+```
+
+Use `npm run build` para gerar o build e `npm test` para executar os testes configurados. A execução ainda não foi validada nesta revisão.
+
+---
+
+## Documentação original da base do exercício
+
 # Requisitos
 ## Instalar as dependências
 `npm install` ou `yarn install`
