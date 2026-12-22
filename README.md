@@ -11,7 +11,7 @@ npm install
 npm start
 ```
 
-Use `npm run build` para gerar o build e `npm test` para executar os testes configurados. A execução ainda não foi validada nesta revisão.
+Use `npm run build` para gerar o build e `npm test` para executar os testes configurados. Projeto de estudo.
 
 ---
 
@@ -32,3 +32,6 @@ O arquivo onde o teste deve ser escrito está em src/components/PostComments/Pos
 
 ## Resolução
 Neste repositório existe uma branch chamada **resolucao** com o exercício resolvido, é importante que a utilize como consulta caso tenha dificuldades ou até mesmo para comparar com a abordagem que você adotou, **não faça simplesmente um copiar/colar** - confio em você ;)
+
+## Revisão local — 22/12/2026
+Build em CI passou; os dois testes React Testing Library e o fluxo de comentário em Chromium passaram.
